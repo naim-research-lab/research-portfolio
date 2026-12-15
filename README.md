@@ -45,6 +45,21 @@ The private research project contains development-stage experimental tooling and
 
 [**View engineering evidence →**](projects/NRL-001/engineering-evidence.md)
 
+## Practical research value
+
+NRL-001 addresses a concrete engineering problem: additional translation or retrieval operations can consume resources without necessarily improving the evidence returned to an AI system. The project investigates how to evaluate those decisions across three languages.
+
+| Potential application | Intended value |
+|---|---|
+| Enterprise knowledge search | More deliberate cross-language evidence retrieval |
+| Multilingual RAG | Better evaluation of evidence quality before answer generation |
+| Resource-constrained AI services | Explicit accounting of additional processing |
+| Reliable AI engineering | Auditable comparisons and failure handling |
+
+Development artifacts include real-model experiments involving two multilingual embedding models, comparative evaluation tooling and historical metric audits. These are evidence of research engineering activity, **not proof of production cost savings or algorithmic superiority**.
+
+[**Read the detailed research and potential applications →**](projects/NRL-001/README.md)
+
 ## Explore the research hub
 
 | Section | Description |
@@ -57,11 +72,15 @@ The private research project contains development-stage experimental tooling and
 
 ## Research integrity
 
-**Evidence before claims.** Development results are exploratory; no claim of confirmed novelty, performance superiority or peer-reviewed publication is made. Private implementation, datasets, exact experimental scores and manuscripts are intentionally excluded.
+**Evidence before claims.** Development results are exploratory; no claim of confirmed novelty, performance superiority or peer-reviewed publication is made. 
+
+**Research confidentiality:** The actual research repository is intentionally private to protect unpublished research, intellectual property, data rights and experimental integrity. This public hub shares only non-confidential research summaries and documented engineering scope. The original algorithm, source code, datasets, raw results, exact scores and manuscript remain private. Technical details can be discussed in interviews within appropriate confidentiality boundaries.
+
+Research is led by Md Naim with AI-assisted workflows; AI review is not independent human peer review.
 
 ## 日本語
 
-Naim Research Labは、効率性と信頼性を重視したAIシステムの個人研究ポートフォリオです。現在、英語・日本語・ベンガル語を対象とした多言語情報検索において、検索精度と計算コストの両立を目指しています。モデル比較、評価基盤の開発、ランキングの妥当性確認、障害時の記録、評価結果の再計算などに取り組んでいます。研究は進行中であり、論文は未発表です。
+Naim Research Labは、効率性と信頼性を重視したAIシステムの個人研究ポートフォリオです。現在、英語・日本語・ベンガル語を対象とした多言語情報検索において、検索精度と計算コストの両立を目指しています。モデル比較、評価基盤の開発、ランキングの妥当性確認、障害時の記録、評価結果の再計算などに取り組んでいます。研究は進行中であり、論文は未発表です。未発表の研究内容、知的財産、データの利用権および実験の公正性を保護するため、研究本体のリポジトリは非公開としています。本ポートフォリオでは公開可能な研究概要と技術的な取り組みのみを紹介します。
 
 [研究概要](projects/NRL-001/README.md) · [技術的な取り組み](projects/NRL-001/engineering-evidence.md)
 

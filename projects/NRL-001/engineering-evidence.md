@@ -1,32 +1,52 @@
 # Research engineering | NRL-001
 
-This page summarizes documented engineering work in the private research repository at a non-confidential level. It is not a release of the research implementation or results.
+**Evidence-backed development work — not a peer-reviewed result**
 
-## Evidence-backed work
+This page summarizes research artifacts inspected in the private repository. It describes what was built and evaluated without publishing the unpublished method, data or performance figures.
 
-| Area | Work represented in the research artifacts |
+## Experimental engineering
+
+| Component | Documented work | Technical value |
+|---|---|---|
+| Evaluation runner | Python-based execution and accounting of retrieval operations | Repeatable comparisons under defined resource constraints |
+| Model adapters | Integration points for multilingual model evaluation | Separation of model integration from evaluation logic |
+| Development notebooks | Documented real-model development runs using two multilingual embedding models | Practical experimentation rather than a conceptual proposal alone |
+| Comparative analysis | Native retrieval, translation-assisted retrieval and simple budget-aware controls | Tests whether added complexity is justified by evidence |
+| Cached-result audit | Historical ranking metrics recomputed and reconciled with saved results | Helps detect errors in evaluation calculations without claiming new model inference |
+
+## Reliability and failure handling
+
+Research test artifacts cover the following behaviors:
+
+| Test concern | Engineering intent |
 |---|---|
-| Experimental tooling | Retrieval evaluation runner, model adapter and development notebooks |
-| Model evaluation | Development experiments using multilingual embedding models |
-| Baseline comparison | Native retrieval and translation-assisted retrieval comparisons under controlled operation budgets |
-| Reliability | Tests covering invalid rankings, retrieval failures and preservation of failure records |
-| Evaluation auditing | Recalculation of stored ranking metrics and comparison against saved outputs |
-| Scientific integrity | Draft protocol, claims registry, data provenance and release checks |
+| Invalid ranking values | Reject malformed or non-finite retrieval scores before relying on them |
+| Native retrieval failure | Preserve failure information and prevent an invalid batch from being treated as a successful comparison |
+| Failed additional retrieval | Track attempted operations even when the extra result is unusable |
+| Ranking ties | Check that arbitrary document identifier changes do not alter intended tie behavior |
 
-The private artifacts were inspected for the presence and scope of this work. This portfolio does not claim an independent rerun of model inference, a fully validated dataset, production readiness or proven performance superiority.
+These are documented test cases, not a new assertion that the entire suite currently passes or that the system is production-certified.
 
-## Why this engineering matters
+## Evaluation and scientific discipline
 
-An AI experiment needs more than a promising accuracy number. A trustworthy evaluation should compare appropriate baselines, account for resources consistently, distinguish failures from successes and preserve evidence so that results can be checked.
+- **Metrics:** top-k retrieval success and reciprocal-rank measurements, including language-aware aggregation.
+- **Resource accounting:** compare operation budgets separately from measured latency or financial cost.
+- **Failure analysis:** examine improvements and regressions rather than reporting gains alone.
+- **Auditability:** maintain a draft protocol, evidence-linked claims, data provenance and release checks.
+- **Development versus confirmation:** avoid treating reused development queries, cached replays or AI-assisted review as independent scientific validation.
 
-Translation can change retrieval quality in either direction. Consequently, evaluating failure cases alongside potential gains is important. This is a general engineering motivation, not a disclosure of a novel research finding.
+## Evidence boundaries
 
-## Research boundaries
+The private repository records researcher-run real-model experiments and computational audits of historical cached rankings. A recent audit reconciled saved comparison metrics; this is not an independent rerun of neural inference. The two models were evaluated on shared development material, so their results are not independent datasets.
 
-Development experiments are exploratory. Final protocol approval, data-rights checks and confirmatory evaluation are distinct from software testing. The private implementation, model outputs, datasets, exact scores and manuscript are not included here.
+The demonstrated value at this stage is research instrumentation and disciplined engineering. General algorithmic superiority, measured cost savings, end-to-end answer accuracy and production readiness remain unproven.
+
+## Confidentiality and authorship
+
+The actual research repository remains private to protect unpublished research, intellectual property, dataset rights and experimental integrity. No private code, data, raw logs, exact performance figures or manuscript are reproduced here. This is independent research led by Md Naim with AI-assisted research and engineering workflows; AI review is not independent human peer review.
 
 [Research overview](README.md) · [Methodology](methodology.md) · [Research status](research-status.md)
 
 ## 日本語
 
-多言語検索の評価基盤、モデル比較、ランキングの妥当性確認、障害時の記録、評価結果の再計算などに取り組んでいます。研究は検証段階であり、性能の優位性や論文採択を主張するものではありません。
+Pythonによる評価基盤、モデルアダプター、複数の多言語埋め込みモデルの開発段階の評価、検索指標の再計算、ランキングの異常値検証、障害時の記録などに取り組んでいます。検索品質と処理量を区別して評価し、改善だけでなく失敗例も分析します。研究本体は未発表研究の保護とデータ利用権の確認のため非公開です。研究成果の優位性や実運用でのコスト削減を実証したものではありません。

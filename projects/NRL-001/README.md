@@ -14,6 +14,7 @@ Multilingual retrieval systems must handle language differences while managing t
 These are research questions, not established findings.
 
 ## Further reading
+- [Research engineering evidence](engineering-evidence.md)
 - [Methodology](methodology.md)
 - [Conceptual architecture](architecture.md)
 - [Status and limitations](research-status.md)

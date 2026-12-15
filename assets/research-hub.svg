@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="title desc">
+<title id="title">Naim Research Lab — AI Research Hub</title><desc id="desc">Independent research in efficient and reliable AI systems.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101e35"/><stop offset="1" stop-color="#17463f"/></linearGradient><pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity=".045"/></pattern></defs>
+<rect width="1200" height="270" rx="16" fill="url(#bg)"/><rect width="1200" height="270" rx="16" fill="url(#grid)"/>
+<g fill="none" stroke="#74d9c3" stroke-width="2" opacity=".5"><path d="M925 45L1060 85L1130 178L1000 220L925 45M925 45L1000 220M1060 85L1000 220M875 142L925 45M875 142L1000 220"/></g>
+<g fill="#a4ebd8"><circle cx="925" cy="45" r="6"/><circle cx="1060" cy="85" r="7"/><circle cx="1130" cy="178" r="5"/><circle cx="1000" cy="220" r="7"/><circle cx="875" cy="142" r="4"/></g>
+<path d="M55 48H105" stroke="#82dec9" stroke-width="4" stroke-linecap="round"/>
+<text x="55" y="83" fill="#a4ebd8" font-family="Arial,sans-serif" font-size="17" font-weight="bold" letter-spacing="3">INDEPENDENT AI RESEARCH</text>
+<text x="55" y="139" fill="#ffffff" font-family="Arial,sans-serif" font-size="49" font-weight="bold">Naim Research Lab</text>
+<text x="57" y="179" fill="#d1e7e7" font-family="Arial,sans-serif" font-size="24">Efficient retrieval. Reliable AI. Evidence-first engineering.</text>
+<text x="57" y="230" fill="#a4ebd8" font-family="Arial,sans-serif" font-size="16">MD NAIM  /  AI RESEARCH HUB  /  EN · JA · BN</text>
+</svg>

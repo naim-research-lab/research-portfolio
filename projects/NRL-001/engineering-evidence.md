@@ -35,6 +35,33 @@ These are documented test cases, not a new assertion that the entire suite curre
 - **Auditability:** maintain a draft protocol, evidence-linked claims, data provenance and release checks.
 - **Development versus confirmation:** avoid treating reused development queries, cached replays or AI-assisted review as independent scientific validation.
 
+## Development milestones — December 2026
+
+The following aggregate activity counts are drawn from archived internal development records. They describe the scope of research engineering, not final scientific findings. The underlying unpublished materials remain private.
+
+| Milestone | Recorded scope |
+|---|---|
+| Literature screening | 100 unique research source records at mixed screening depths; full-text review is not complete |
+| Multilingual evaluation design | Three languages and nine query/document language combinations |
+| Technical pilot | 180 query instances in one exploratory batch |
+| Experimental analysis | Five analyses of that same batch, including baseline comparisons and ablation |
+| Statistical implementation checks | 1,000 synthetic cases and 32,587 joint allocations checked in an internal validation |
+| Automated testing | 77 tests passed in one archived development run |
+| Reproducibility | Internal replay of stored ranking records and metric calculations; draft manuscript prepared |
+
+The pilot is exploratory, not an independently curated held-out evaluation. The five analyses are not five independent experiments. Synthetic validation checks implementation behavior, not population-level statistical validity. The archived test result is not a claim about the current entire test suite. Full-text literature review, dataset rights, independent human validation, confirmatory evaluation, and publication approval remain outstanding. Exact performance scores, model configuration, original method, source data, raw outputs and manuscript are intentionally not disclosed.
+
+### 日本語：研究開発の進捗（2026年12月時点）
+
+- 関連研究100件の文献情報を整理・スクリーニング（全文レビューは継続中）。
+- 3言語・9通りの言語組み合わせを対象に、180件のクエリによる探索的な技術実験を実施。
+- 同一実験バッチに対し、ベースライン比較やアブレーションを含む5種類の分析を実施。
+- 統計計算の実装について、1,000件の合成ケースと32,587通りの割当を用いて内部検証。
+- 保存済みの開発時点の実行記録では、自動テスト77件が成功。
+- 評価指標の再計算、内部再現性の確認、論文草稿の作成に取り組んだ。
+
+上記は研究開発の規模を示す内部記録の概要であり、査読済み成果、独立検証済みの性能、手法の優位性を示すものではありません。未発表の手法、データ、数値結果、論文草稿は非公開です。
+
 ## Evidence boundaries
 
 The private repository records researcher-run real-model experiments and computational audits of historical cached rankings. A recent audit reconciled saved comparison metrics; this is not an independent rerun of neural inference. The two models were evaluated on shared development material, so their results are not independent datasets.

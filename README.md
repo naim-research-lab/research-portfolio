@@ -32,6 +32,11 @@ Designing AI systems that use computational resources responsibly while deliveri
 
 [**Explore NRL-001 →**](projects/NRL-001/README.md)
 
+
+### Research progress — December 2026
+
+Recent internal development extends the evaluation framework with paired statistical sensitivity analysis, ranking failure diagnostics, computational-budget auditing, and dataset provenance and copyright verification tooling. These activities support reproducibility and responsible research; independent human review, rights clearance and confirmatory evaluation remain pending. [Development evidence](projects/NRL-001/engineering-evidence.md).
+
 ## Research engineering
 
 The private research project contains development-stage experimental tooling and evaluation artifacts. This public portfolio presents only their non-confidential scope.

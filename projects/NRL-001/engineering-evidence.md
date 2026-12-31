@@ -62,6 +62,23 @@ The pilot is exploratory, not an independently curated held-out evaluation. The 
 
 上記は研究開発の規模を示す内部記録の概要であり、査読済み成果、独立検証済みの性能、手法の優位性を示すものではありません。未発表の手法、データ、数値結果、論文草稿は非公開です。
 
+
+## Additional development checkpoints — 19–22 December 2026
+
+| Area | Documented internal work |
+|---|---|
+| Statistical evaluation | Paired family-level resampling, uncertainty analysis and sensitivity to incomplete relevance labels |
+| Retrieval diagnostics | Ranking failure analysis, matched-budget comparisons and feasibility checks using alternative computational derivations |
+| Resource accounting | Local CPU overhead measurement design and separation of replay timing from live inference cost |
+| Data governance | Historical source provenance, revision and checksum verification, attribution review and copyright-risk screening |
+| Reproducibility | Offline verification of archived evidence and implementation checks; preservation of earlier experimental records |
+
+These are internal development and audit activities, not new independent model experiments or proof of superiority. Dataset rights and independent human review remain outstanding. No unpublished method, exact performance result, source text or manuscript is disclosed.
+
+### 日本語：追加の研究開発進捗
+
+2026年12月19日から22日の内部記録では、対応のある統計的再標本化、不確実性と評価ラベルの感度分析、検索失敗の分析、計算予算を統一した比較、データの出典・改訂履歴・ハッシュ値の検証、著作権リスクの確認に取り組みました。独立した第三者による検証、データ利用権の最終確認、確証的評価は未完了です。未発表の手法や性能数値は公開していません。
+
 ## Evidence boundaries
 
 The private repository records researcher-run real-model experiments and computational audits of historical cached rankings. A recent audit reconciled saved comparison metrics; this is not an independent rerun of neural inference. The two models were evaluated on shared development material, so their results are not independent datasets.

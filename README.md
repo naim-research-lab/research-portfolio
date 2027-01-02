@@ -65,6 +65,31 @@ Development artifacts include real-model experiments involving two multilingual 
 
 [**Read the detailed research and potential applications →**](projects/NRL-001/README.md)
 
+## Research capabilities and practical applications
+
+This section maps publicly documented work to research and engineering capabilities. It is not a claim of completed scientific validation.
+
+| Capability | Public evidence |
+|---|---|
+| Research problem formulation | Multilingual evidence retrieval under constrained operation budgets |
+| Algorithm evaluation | Native and translation-assisted retrieval comparisons, budget-matched controls and exploratory ablation |
+| Statistical evaluation | Paired family-level resampling, uncertainty and sensitivity analysis |
+| Research software | Python evaluation runners, model adapters, ranking validation and metric audits |
+| Reproducibility | Archived experimental records, automated checks and separation of exploratory and confirmatory evaluation |
+| Data governance | Provenance, revision and checksum verification; rights clearance remains pending |
+
+### Research-to-application engineering
+
+Related public engineering projects demonstrate complementary skills for turning research prototypes into applications:
+
+- [Aqlyra](https://github.com/naim-munshi/aqlyra-rag-ai): AI knowledge retrieval, REST APIs and application integration.
+- [Metriqen](https://github.com/naim-munshi/metriqen-llm-serving-optimization): LLM serving and performance evaluation.
+- [IhsanVision](https://github.com/naim-munshi/ihsanvision-ai-industrial-anomaly-detection): computer vision and anomaly detection.
+
+These are separate engineering projects, not independent validation of NRL-001. Research is led by Md Naim using AI-assisted workflows. No claim of peer-reviewed publication, confirmed novelty or production-scale effectiveness is made.
+
+[Detailed development evidence](projects/NRL-001/engineering-evidence.md) · [Research limitations and release gates](projects/NRL-001/research-status.md)
+
 ## Explore the research hub
 
 | Section | Description |
